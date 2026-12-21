@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero is included, multiplier zero is excluded, and scales of both signs at the absolute lower bound are retained.",
+      "clause": "scope",
+      "conclusion": "Existence of an identity for every natural index is equivalent to the multiplier being one modulo six.",
+      "definitions": "The integer recurrence starts at one and zero. A tuple of coefficients and one Boolean per term encode the allowed signs.",
+      "dependencies": "Only field operations, integer casts, finite sums and the defined recurrence enter the target. The classification is not a premise.",
+      "hypotheses": "The multiplier must be positive before either direction is asserted. Both tuples are independent of the running index.",
+      "nonvacuity": "For rational coefficients and scale two the multiplier one is witnessed by the identity monomial with all masks false.",
+      "quantifiers": "Every characteristic zero field and integer scale of absolute value at least two, followed by every positive natural multiplier.",
+      "scope_and_credit": "Glampe and coauthors ask for general multipliers. The cited Trureturing result covers this scaled family only.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2fc3c9cdc551728f2e6399bc665c4fbc774d42067d02d88930684059fd7a0965",
+  "repository": "lean4human-staging/L4H-20261221-151827-8CE8-GlampeScaledSixPeriodMultipliers",
+  "reviewer_operation": "site-review-KEuqWAR7Edk9vSnRoD1JW6Zz5TY857RJiOGrlFJLY5o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Glampe and coauthors ask for general multipliers. The cited Trureturing result covers this scaled family only. Every characteristic zero field and integer scale of absolute value at least two, followed by every positive natural multiplier. Existence of an identity for every natural index is equivalent to the multiplier being one modulo six. Index zero is included, multiplier zero is excluded, and scales of both signs at the absolute lower bound are retained.",
+  "source_digest": "501ecadf0d05a2f98edc2cc2336b2e8003ca089c765844c8001482dc48ed28d6",
+  "target_id": "proposition"
+}
