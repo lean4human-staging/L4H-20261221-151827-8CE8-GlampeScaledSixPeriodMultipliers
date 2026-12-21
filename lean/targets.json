@@ -9,5 +9,37 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human-staging/L4H-20261221-151827-8CE8-GlampeScaledSixPeriodMultipliers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "90ebfe0c35dd8786f2d0826ad8cd7c6e7612c05f4cf48575cc07bb25d3a8043b",
+      "source": {
+        "revision": "69b317d034af20df09c7b3d690ac06488e52f087",
+        "path": "README.md",
+        "sha256": "501ecadf0d05a2f98edc2cc2336b2e8003ca089c765844c8001482dc48ed28d6",
+        "authors": [
+          "Joey Glampe",
+          "Aryaman Joshi",
+          "Swagat Malla",
+          "Matthew Richey",
+          "Matthew Wright"
+        ],
+        "locator": "§1, p. 2 (PDF p. 2), equations (9)–(10) and the questions “Given a gibonacci sequence, for which values of k do such identities exist? How are the coefficients obtained?”",
+        "prior_credit": "Glampe, Joshi, Malla, Richey, and Wright posed the general multiplier and coefficient questions after equation ten. The fixed TrureTuring theorem classifies the recurrence with initial terms one and zero, first coefficient the scale, second coefficient minus its square and absolute scale at least two. For multipliers congruent to one modulo six the leading coefficient alone is one, all other coefficients and all sign bits are zero."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $t$ with $|t|\\ge 2$, define the integer sequence $(G_{t,n})_{n\\ge 0}$ by\n\n$$G_{t,0}=1,\\qquad G_{t,1}=0,\\qquad G_{t,n+2}=tG_{t,n+1}-t^2G_{t,n}\\quad(n\\ge 0).$$\n\nLet $K$ be a field of characteristic zero, write $\\overline{x}$ for the image of $x\\in\\mathbb{Z}$ in $K$, and let $k$ be a positive integer. Prove that $k\\equiv 1\\pmod{6}$ if and only if there exist coefficients $c_0,\\ldots,c_k\\in K$ and bits $\\varepsilon_0,\\ldots,\\varepsilon_k\\in\\{0,1\\}$, all independent of $n$, such that the following identity holds for every $n\\ge 0$.\n\n$$\\overline{G_{t,kn}}=\\sum_{i=0}^{k} c_i(-1)^{n\\varepsilon_i}\\left(\\overline{G_{t,n}}\\right)^i.$$",
+          "title": "Multipliers for polynomial identities of a scaled six-period recurrence",
+          "value": "The normalized sequence has period six. Its residue pattern controls polynomial identities with alternating signs, including those with rational coefficients."
+        },
+        "zh": {
+          "statement": "对每个满足 $|t|\\ge 2$ 的整数 $t$，按下式定义整数数列 $(G_{t,n})_{n\\ge 0}$。\n\n$$G_{t,0}=1,\\qquad G_{t,1}=0,\\qquad G_{t,n+2}=tG_{t,n+1}-t^2G_{t,n}\\quad(n\\ge 0).$$\n\n设 $K$ 是特征为零的域，用 $\\overline{x}$ 表示整数 $x$ 在 $K$ 中的像，并取正整数 $k$。证明 $k\\equiv 1\\pmod{6}$ 当且仅当存在系数 $c_0,\\ldots,c_k\\in K$ 和符号位 $\\varepsilon_0,\\ldots,\\varepsilon_k\\in\\{0,1\\}$，它们均与 $n$ 无关，使下式对每个 $n\\ge 0$ 成立。\n\n$$\\overline{G_{t,kn}}=\\sum_{i=0}^{k} c_i(-1)^{n\\varepsilon_i}\\left(\\overline{G_{t,n}}\\right)^i.$$",
+          "title": "缩放六周期递推的多项式恒等式乘数",
+          "value": "归一化数列具有六项周期。这个分类刻画其取值如何约束符号随指标奇偶性变化的多项式恒等式，并涵盖有理系数的情形。"
+        }
+      }
+    }
+  }
 }
